@@ -1,0 +1,45 @@
+<!-- Product Section -->
+<div class="product-section">
+
+  <!-- Decorative Shapes -->
+  <div class="left-design"></div>
+  <div class="right-design"></div>
+
+  <div class="container-fluid bg-light py-5">
+
+    <!-- Section Heading -->
+    <div class="text-center mb-5">
+      <h2 class="fw-bold text-dark">Our Products</h2>
+      <p class="text-muted">Choose from our latest collection</p>
+      <hr class="w-25 mx-auto">
+    </div>
+
+    <div class="container">
+      <div class="row g-4">
+
+        @for (item of products; track item.id) {
+
+        <div class="col-md-4 d-flex justify-content-center">
+
+          <div class="product-wrapper p-2">
+            <app-card [product]="item"></app-card>
+          </div>
+
+        </div>
+
+        } @empty {
+
+        <div class="col-12 text-center">
+          <div class="alert alert-warning">
+            There are no items.
+          </div>
+        </div>
+
+        }
+
+      </div>
+    </div>
+
+  </div>
+</div>
+

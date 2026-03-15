@@ -1,0 +1,44 @@
+/* Section title */
+.faq-title{
+font-weight:bold;
+color:#333;
+}
+
+/* Accordion container */
+.custom-accordion{
+max-width:800px;
+margin:auto;
+}
+
+/* Accordion items */
+.faq-item{
+border-radius:10px;
+margin-bottom:12px;
+overflow:hidden;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+border:none;
+}
+
+/* Question button */
+.faq-btn{
+background:#ffffff;
+font-weight:500;
+transition:0.3s;
+}
+
+/* Hover effect */
+.faq-btn:hover{
+background:#f8f9fa;
+}
+
+/* When opened */
+.accordion-button:not(.collapsed){
+background:linear-gradient(90deg,#ff5e14,#ff7a3d);
+color:white;
+}
+
+/* Answer text */
+.accordion-body{
+background:#fafafa;
+line-height:1.6;
+}
